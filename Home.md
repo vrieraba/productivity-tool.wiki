@@ -15,10 +15,6 @@ docker rmi $(docker images -qa -f 'dangling=true')
 ```
 docker exec -it container_id /bin/sh
 ```
-- Generate docker repository version
-```
-
-```
 
 ## Release procedure
 1. Tag your image in docker
